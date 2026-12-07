@@ -8,6 +8,7 @@ export default defineAgent({
       { id: "fast", value: "true" },
     ],
   },
-  // Reach-back is a feature: the assistant can schedule a later wake in this conversation.
+  // Assistant reach-back: wake this conversation later. Member follow-ups use create_followup/nudge_followup.
   builtinTools: { reminders: true },
 });
+
